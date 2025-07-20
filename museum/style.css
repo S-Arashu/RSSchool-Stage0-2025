@@ -26,3 +26,75 @@
   font-family: Forum;
   src: url("assets/fonts/Forum/Forum-Regular.ttf");
 }
+
+:root {
+  --font-family: "Roboto", sans-serif;
+  --second-family: "Forum", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  margin: auto;
+  width: 1440px;
+}
+
+.page-header {
+  background-color: #030303;
+}
+
+.container-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  width: 199px;
+  padding: 59px 0 58px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.logo__img {
+  width: 49px;
+  height: 26px;
+  background-image: url(./assets/svg/logo.svg);
+}
+
+.logo__text {
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 28px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.navigation {
+  max-width: 775px;
+}
+
+.navigation__list {
+  display: flex;
+}
+
+.navigation__item {
+  list-style: none;
+}
+
+.navigation__link {
+  font-family: var(--font-family);
+  font-weight: 200;
+  font-size: 22px;
+  letter-spacing: 0.09em;
+  color: #fff;
+  text-decoration: none;
+  padding: 62px 0 62px 55px;
+}
