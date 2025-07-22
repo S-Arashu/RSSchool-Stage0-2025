@@ -182,6 +182,11 @@ body {
   padding: 26px 64px;
   margin: 7% 0 0 0;
   max-width: 232px;
+  transition: all 0.3s ease-in-out;
+}
+
+.welcome-section__link:hover {
+  background-color: #9d8665;
 }
 
 .pagination {
@@ -254,6 +259,10 @@ body {
 }
 
 /* visiting */
+
+.visiting-section {
+  padding-bottom: 75px;
+}
 
 .visiting-section__title {
   color: #9d8665;
@@ -335,4 +344,86 @@ body {
 
 .gallery__desc-google-street {
   font-size: 18px;
+}
+
+/* explore */
+
+.explore-section {
+  background-color: #030303;
+}
+
+.explore-container {
+  display: flex;
+  padding: 75px 0;
+  justify-content: space-between;
+}
+
+.explore-section__title {
+  position: relative;
+  margin-bottom: 12%;
+}
+
+.explore-section__title::after {
+  content: "";
+  left: 0;
+  right: 0;
+  bottom: -25px;
+  height: 3px;
+  background-color: #710707;
+  position: absolute;
+}
+
+.explore-desc {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  width: 660px;
+}
+
+.explore-section__desc {
+  font-family: var(--font-family);
+  font-weight: 300;
+  font-size: 22px;
+  line-height: 175%;
+  color: #fff;
+  margin-bottom: 0.5%;
+}
+
+.allocation {
+  color: #caaa7d;
+}
+
+.img-wrapper {
+  margin-top: 1%;
+  position: relative;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0) 58%,
+    rgba(44, 87, 242, 0.29) 58%
+  );
+}
+
+.img-wrapper::after {
+  content: url(./assets/svg/explore-slider.svg);
+  position: absolute;
+  width: 39px;
+  height: 700px;
+  left: 58%;
+  right: 0;
+  z-index: 1;
+  bottom: 3px;
+}
+
+.img-wrapper::before {
+  content: "";
+  position: absolute;
+  left: 8%;
+  right: 0;
+  top: 0;
+  height: 700px;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0) 58%,
+    rgb(8 33 123 / 29%) 58%
+  );
 }
