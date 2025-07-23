@@ -400,7 +400,74 @@
         </div>
       </section>
       <section class="section tickets-section" id="tickets">
-        <div class="container"></div>
+        <div class="container">
+          <h2 class="welcome-section__title visiting-section__title">
+            BUY TICKETS
+          </h2>
+          <div class="tickets-section__wrapper">
+            <img
+              src="./assets/img/tickets-img.jpg"
+              alt="Tickets"
+              class="tickets-section__img"
+            />
+            <div class="tickets-section__ticket-type">
+              <h3 class="ticket-type__title">Ticket Type</h3>
+              <label class="ticket-type__variant"
+                >Permanent exhibition
+                <input
+                  class="ticket-type__input"
+                  type="radio"
+                  checked="checked"
+                  name="radio"
+                />
+                <span class="tickets-section__checkmark"></span>
+              </label>
+              <label class="ticket-type__variant"
+                >Temporary exhibition
+                <input class="ticket-type__input" type="radio" name="radio" />
+                <span class="tickets-section__checkmark"></span>
+              </label>
+              <label class="ticket-type__variant"
+                >Combined Admission
+                <input class="ticket-type__input" type="radio" name="radio" />
+                <span class="tickets-section__checkmark"></span>
+              </label>
+            </div>
+            <div class="tickets-section__amount">
+              <h3 class="amount__title">Amount</h3>
+              <p class="amount__age">Basic 18+</p>
+              <div class="amount__count">
+                <button class="amount-count__sign" type="button">-</button>
+                <input
+                  type="number"
+                  min="0"
+                  max="20"
+                  value="1"
+                  readonly
+                  class="amount-count__number"
+                />
+                <button class="amount-count__sign" type="button">+</button>
+              </div>
+              <p class="amount__age">Senior 65+</p>
+              <div class="amount__count">
+                <button class="amount-count__sign" type="button">-</button>
+                <input
+                  type="number"
+                  min="0"
+                  max="20"
+                  value="1"
+                  readonly
+                  class="amount-count__number"
+                />
+                <button class="amount-count__sign" type="button">+</button>
+              </div>
+              <h3 class="amount__total-cost">
+                Total €<span class="amount__total-cost-num">220</span>
+              </h3>
+              <button class="amount__buy-now">Buy Now</button>
+            </div>
+          </div>
+        </div>
       </section>
       <section class="section contacts-section" id="contacts">
         <div class="container"></div>
