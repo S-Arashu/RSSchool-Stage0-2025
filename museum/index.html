@@ -187,9 +187,9 @@
       <section class="section explore-section" id="explore">
         <div class="container explore-container">
           <div class="explore-desc">
-            <h1 class="welcome-section__title explore-section__title">
+            <h2 class="welcome-section__title explore-section__title">
               Picture explore
-            </h1>
+            </h2>
             <p class="explore-section__desc">
               Las Meninas is a 1656 painting by Diego Velázquez, the leading
               artist of the Spanish Golden Age.
@@ -214,7 +214,115 @@
         </div>
       </section>
       <section class="section video-section" id="video">
-        <div class="container"></div>
+        <div class="container">
+          <div class="video__desc">
+            <h2 class="welcome-section__title video-section__title">
+              Video journey
+            </h2>
+            <p class="video__text">
+              Enter and visit one of the most famous museums in the world and
+              enjoy masterpieces such as Mona Lisa or Hammurabi's Code
+            </p>
+          </div>
+          <div class="video__items">
+            <div class="video__wrapper">
+              <video
+                src="assets/video/video.mp4"
+                poster="./assets/img/video-main.jpg"
+              ></video>
+              <div class="controls">
+                <img
+                  src="./assets/svg/play-button.svg"
+                  alt="Play button"
+                  class="controls__play"
+                />
+                <input
+                  type="range"
+                  value="54"
+                  min="0"
+                  max="100"
+                  step="1"
+                  class="progress"
+                />
+                <img
+                  src="./assets/svg/volume.svg"
+                  alt="Volume icon"
+                  class="controls__volume"
+                />
+                <input
+                  type="range"
+                  value="40"
+                  min="0"
+                  max="100"
+                  step="1"
+                  class="progress__volume"
+                />
+                <img
+                  src="./assets/svg/video-size.svg"
+                  alt="Full screen"
+                  class="controls__size"
+                />
+              </div>
+            </div>
+            <div class="video__other-videos">
+              <div class="next-video">
+                <img
+                  src="./assets/img/video-statues.jpg"
+                  alt="Exposition - Le Corps et l’Ame. De Dona..."
+                  class="next-video__image"
+                />
+                <!-- <button class="next-video__play-button"></button> -->
+              </div>
+              <div class="next-video">
+                <img
+                  src="./assets/img/video-statue.jpg"
+                  alt="Au Louvre ! La Venus de Milo"
+                  class="next-video__image"
+                />
+                <!-- <button class="next-video__play-button">
+                  <img
+                    src="./assets/svg/youtube-icon.svg"
+                    alt="Play button"
+                    class="play-button"
+                  />
+                </button> -->
+              </div>
+              <div class="next-video">
+                <img
+                  src="./assets/img/video-museum.jpg"
+                  alt="Promenade dans les collections mesop..."
+                  class="next-video__image"
+                />
+                <!-- <button class="next-video__play-button">
+                  <img
+                    src="./assets/svg/youtube-icon.svg"
+                    alt="Play button"
+                    class="play-button"
+                  />
+                </button> -->
+              </div>
+            </div>
+          </div>
+          <div class="video__pagination">
+            <img
+              src="./assets/svg/pagination-left.svg"
+              alt="Previous page"
+              class="video__pagination-left"
+            />
+            <div
+              class="video__pagination-page video__pagination-current-page"
+            ></div>
+            <div class="video__pagination-page"></div>
+            <div class="video__pagination-page"></div>
+            <div class="video__pagination-page"></div>
+            <div class="video__pagination-page"></div>
+            <img
+              src="./assets/svg/pagination-right.svg"
+              alt="Next page"
+              class="video__pagination-right"
+            />
+          </div>
+        </div>
       </section>
       <section class="section gallery-section" id="gallery">
         <div class="container"></div>
