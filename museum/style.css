@@ -604,6 +604,10 @@ body {
 
 /* tickets */
 
+.tickets-section {
+  margin-bottom: 75px;
+}
+
 .tickets-section__wrapper,
 .tickets-section__ticket-type {
   display: flex;
