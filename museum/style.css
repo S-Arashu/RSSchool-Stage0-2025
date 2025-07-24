@@ -305,8 +305,7 @@ body {
   transition: all 0.3s ease-in-out;
 }
 
-.gallery__link:hover + .gallery__title::after {
-  /* filter: sepia(0.5); */
+.gallery__link:hover .gallery__title::after {
   width: 100%;
 }
 
@@ -330,6 +329,7 @@ body {
   height: 2px;
   bottom: -10px;
   background-color: #710707;
+  transition: all 0.3s ease-in-out;
 }
 
 .gallery__desc,
