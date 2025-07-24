@@ -62,7 +62,8 @@ body {
   align-items: center;
 }
 
-.logo {
+.logo,
+.footer-top__logo {
   width: 199px;
   padding: 59px 0 58px 0;
   display: flex;
@@ -794,4 +795,88 @@ body {
 
 .contacts-section__map {
   float: right;
+}
+
+/* footer */
+
+.page-footer {
+  background-color: #030303;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.page-footer__top {
+  border-bottom: 3px solid #666;
+}
+
+.footer-top__logo {
+  padding-top: 0;
+}
+
+.footer-top__sections {
+  display: flex;
+  flex-direction: column;
+  padding: 87px 0 50px 0;
+  height: 128px;
+  justify-content: space-between;
+}
+
+.footer-top__section-right {
+  padding-left: 2%;
+}
+
+.contacts-section {
+  padding-bottom: 68px;
+}
+
+.footer-top__sections-link {
+  font-family: var(--font-family);
+  font-weight: 200;
+  font-size: 22px;
+  letter-spacing: 0.09em;
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.footer-top__socials {
+  display: flex;
+  gap: 23px;
+  padding-top: 8%;
+  margin-left: 18%;
+}
+
+.socials__img {
+  padding: 12px;
+  border: 1px solid #666;
+  border-radius: 50px;
+  width: 24px;
+  height: 24px;
+}
+
+.socials__links {
+  cursor: pointer;
+}
+
+.bottom-text {
+  font-family: var(--font-family);
+  font-weight: 200;
+  font-size: 22px;
+  line-height: 100%;
+  letter-spacing: 0.09em;
+  color: #fff;
+  padding: 30px 0 30px 0;
+}
+
+.bottom__year {
+  padding-right: 2%;
+}
+
+.bottom__link-to-school {
+  cursor: pointer;
+  text-decoration: none;
 }
