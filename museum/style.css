@@ -752,3 +752,46 @@ body {
   background-color: #000;
   cursor: pointer;
 }
+
+/* contacts */
+
+.contacts-section__wrapper {
+  display: flex;
+  justify-content: space-between;
+}
+
+.contacts-section__contacts {
+  width: 282px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 5%;
+}
+
+.contacts-section__title {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 28px;
+  color: #000;
+  margin: 0 0 3% 0;
+}
+
+.contacts-section__info,
+.contacts-section__link {
+  font-family: var(--font-family);
+  font-weight: 300;
+  font-size: 22px;
+  color: #000;
+}
+
+.contacts-section__info {
+  margin: 0;
+}
+
+.contacts-section__link {
+  text-decoration: none;
+}
+
+.contacts-section__map {
+  float: right;
+}
