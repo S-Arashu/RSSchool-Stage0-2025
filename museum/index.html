@@ -61,6 +61,11 @@
                 >Discover the Louvre</a
               >
             </div>
+            <img
+              src="./assets/img/main-pic.jpg"
+              alt="The Louvre"
+              class="hidden-img"
+            />
             <div class="pagination">
               <div class="pagination__pages-info">
                 <span class="pagination__count pagination__current-page"
@@ -236,6 +241,14 @@
                 src="assets/video/video.mp4"
                 poster="./assets/img/video-main.jpg"
               ></video>
+              <input
+                type="range"
+                value="30"
+                min="0"
+                max="100"
+                step="1"
+                class="progress-hiding"
+              />
               <div class="controls">
                 <img
                   src="./assets/svg/play-button.svg"
@@ -493,7 +506,7 @@
           </h2>
           <div class="contacts-section__wrapper">
             <div class="contacts-section__contacts">
-              <h3 class="contacts-section__title">
+              <h3 class="contacts-section__title contacts-title">
                 Palais Royal <br />
                 Musee du Louvre
               </h3>
@@ -541,7 +554,7 @@
             <div class="logo__img"></div>
             <div class="logo__text">Louvre</div>
           </div>
-          <div class="footer-top__sections">
+          <div class="footer-top__sections footer-top__section-left">
             <a href="#visiting" class="footer-top__sections-link">Visiting</a
             ><a href="#explore" class="footer-top__sections-link">Explore</a
             ><a href="#video" class="footer-top__sections-link">Video</a>
@@ -589,7 +602,7 @@
         </div>
       </div>
       <div class="page-footer__bottom">
-        <div class="container footer-container">
+        <div class="container footer-container footer-container-bottom">
           <p class="bottom-text bottom__year">&copy 2021</p>
           <a
             href="https://rs.school/"

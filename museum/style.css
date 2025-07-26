@@ -524,6 +524,10 @@ body {
   padding: 27px 30px 27px 0;
 }
 
+.progress-hiding {
+  display: none;
+}
+
 .progress,
 .progress__volume {
   transition: all 0.3s ease-in-out;
@@ -1122,6 +1126,10 @@ body {
     margin: 7.6% 0 0 0;
   }
 
+  .hidden-img {
+    display: none;
+  }
+
   .pagination__count {
     font-size: 20px;
   }
@@ -1403,5 +1411,400 @@ body {
   .bottom__link-to-school {
     display: inline-block;
     padding-left: 3%;
+  }
+}
+
+@media (max-width: 800px) {
+  .container {
+    max-width: 760px;
+  }
+
+  .tickets-section__img {
+    width: 444px;
+    height: 340px;
+  }
+
+  .footer-container {
+    justify-content: space-around;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    max-width: 728px;
+  }
+
+  .logo {
+    padding: 44px 0 35px 0;
+  }
+
+  .welcome-section__title {
+    font-size: 40px;
+    line-height: 154%;
+  }
+
+  .welcome-section__desc {
+    font-size: 20px;
+  }
+
+  .hidden-img {
+    display: inline-block;
+    width: 100%;
+  }
+
+  .container-welcome {
+    background-image: none;
+  }
+
+  .welcome-section_background {
+    background: transparent;
+  }
+
+  .welcome-section,
+  .container-welcome {
+    height: 861px;
+  }
+
+  .welcome-section__link {
+    display: none;
+  }
+
+  .welcome-section__title {
+    text-align: center;
+  }
+
+  .welcome-section__about {
+    align-items: center;
+    margin: auto;
+    padding-top: 0;
+  }
+
+  .welcome-section__desc {
+    margin-bottom: 8.2%;
+  }
+
+  .pagination {
+    position: relative;
+    height: 90px;
+  }
+
+  .pagination__pages-info {
+    margin-left: 7%;
+    margin-right: 5%;
+    gap: 15%;
+  }
+
+  .pagination__controls {
+    margin-right: 6%;
+  }
+
+  .burger-images {
+    width: 90%;
+    margin: auto;
+    gap: 20px;
+  }
+
+  .gallery__img:first-child {
+    width: 100%;
+  }
+
+  .gallery__img:nth-child(2),
+  .gallery__img:last-child {
+    width: 48%;
+  }
+
+  .gallery__img:last-child {
+    padding-top: 20px;
+    padding-left: 20px;
+  }
+
+  .burger-images::after {
+    content: "";
+    position: absolute;
+    left: 50px;
+    right: 0;
+    height: 1px;
+    bottom: 124px;
+    background-color: rgba(255, 255, 255, 0.5);
+    width: 658px;
+  }
+
+  /* .burger-socials {
+    padding: 75px 0 35px 0;
+    justify-content: center;
+  } */
+
+  .gallery__card,
+  .gallery__link {
+    width: 280px;
+    height: 301px;
+  }
+
+  .visiting-section__title {
+    margin: 41px 0 58px 0;
+    text-align: left;
+  }
+
+  .gallery {
+    column-gap: 56px;
+    row-gap: 40px;
+  }
+
+  .gallery__title {
+    font-size: 22px;
+    margin-top: 9%;
+    margin-bottom: 8%;
+    letter-spacing: 0.14em;
+  }
+
+  .gallery__desc {
+    font-size: 18px;
+  }
+
+  .visiting-section {
+    padding-bottom: 81px;
+  }
+
+  .explore-section__desc {
+    display: none;
+  }
+
+  .explore-section__title {
+    text-align: left;
+  }
+
+  .explore-container {
+    padding: 41px 0;
+  }
+
+  .img-wrapper {
+    margin-top: 0.4%;
+  }
+
+  .img-wrapper::after {
+    left: 58%;
+  }
+
+  .video__desc {
+    margin: 40px 0 18px 0;
+  }
+
+  .progress-hiding {
+    display: block;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(
+      to right,
+      #710707 0%,
+      #710707 30%,
+      #c4c4c4 30%,
+      #c4c4c4 100%
+    );
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  .progress-hiding::-webkit-slider-thumb,
+  .progress-hiding::-webkit-slider-thumb {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    -webkit-appearance: none;
+    cursor: pointer;
+    background: #fff;
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  .controls__play {
+    width: 23px;
+    height: 29px;
+    padding: 0px 0 7px 29px;
+  }
+
+  .progress {
+    display: none;
+  }
+
+  .progress__volume {
+    width: 195px;
+    flex-grow: 1;
+  }
+
+  .controls__volume {
+    width: 27px;
+    height: 21px;
+    margin-left: 1%;
+    margin-bottom: 1%;
+  }
+
+  .controls__size {
+    width: 27px;
+    height: 27px;
+    padding: 0px 31px 12px 0;
+  }
+
+  .controls {
+    height: 48px;
+  }
+
+  .next-video:last-child {
+    display: none;
+  }
+
+  .video__other-videos {
+    padding-bottom: 2%;
+    gap: 20px;
+    padding: 20px 0;
+  }
+
+  .video__pagination {
+    width: 190px;
+    gap: 20px;
+  }
+
+  .video-section {
+    margin-bottom: 77px;
+  }
+
+  .gallery-section__title {
+    padding: 41px 0;
+    text-align: left;
+  }
+
+  .gallery-section-images {
+    columns: 2;
+    height: 1220px;
+  }
+
+  .gallery-section {
+    height: 1220px;
+  }
+
+  .tickets-section {
+    margin-bottom: 40px;
+  }
+
+  .tickets-section__amount {
+    margin-right: 5.8%;
+  }
+
+  .amount__title {
+    margin-bottom: -6%;
+  }
+
+  .amount__age {
+    margin-top: 28%;
+    margin-bottom: 5%;
+  }
+
+  .amount__count {
+    margin-bottom: -25px;
+  }
+
+  .amount__total-cost {
+    margin-top: 36%;
+    margin-bottom: 22%;
+  }
+
+  .tickets-section__wrapper {
+    gap: 60px;
+  }
+
+  .parallax,
+  .parallax__img {
+    height: 300px;
+  }
+
+  .contacts-title {
+    font-size: 20px;
+  }
+
+  .contacts-section__wrapper {
+    flex-direction: column;
+  }
+
+  .contacts-section__map {
+    width: 100%;
+  }
+
+  .visiting-section__title::after,
+  .explore-section__title::after {
+    bottom: -24px;
+  }
+
+  .contacts-section__map {
+    margin-top: 5.5%;
+  }
+
+  .contacts-section__info,
+  .contacts-section__link {
+    font-size: 18px;
+  }
+
+  .contacts-section__contacts {
+    gap: 16px;
+  }
+
+  .contacts-section__title {
+    margin: 1% 0 8.4% 0;
+  }
+
+  .footer-top__sections-link {
+    font-size: 18px;
+  }
+
+  .footer-top__sections {
+    gap: 25px;
+  }
+
+  .footer-top__sections {
+    margin-right: 7%;
+  }
+
+  .footer-top__sections {
+    height: 110px;
+    padding: 60px 46px 0px 0;
+    margin-right: 18%;
+    margin-left: 0;
+  }
+
+  .footer-top__section-right {
+    margin-right: 6%;
+  }
+
+  /* .footer-top__sections {
+    padding: 60px 46px 0px 0;
+    margin-left: 0%;
+    margin-right: 19%;
+  } */
+
+  .footer-logo {
+    align-self: end;
+    margin-right: 13%;
+  }
+
+  .footer-top__section-left {
+    margin-right: 18%;
+  }
+
+  .footer-top__socials {
+    padding-top: 7%;
+    margin-left: 29%;
+    margin-bottom: 5%;
+  }
+
+  .footer-container-bottom {
+    gap: 13.5%;
+  }
+
+  .bottom-text {
+    margin: 0;
+    padding: 38px 0 38px 0;
+  }
+
+  .bottom__link-to-school {
+    padding-left: 4.5%;
   }
 }
