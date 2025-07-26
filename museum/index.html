@@ -36,6 +36,12 @@
             </li>
           </ul>
         </nav>
+        <div class="header-hamburger__menu">
+          <div class="hamburger__menu" id="menu">
+            <span class="hamb"></span><span class="hamb"></span
+            ><span class="hamb"></span>
+          </div>
+        </div>
       </div>
     </header>
     <main class="page-main">
@@ -199,7 +205,7 @@
               <span class="allocation">"yellow veil"</span> of dust that had
               gathered since the previous restoration in the 19th century.
             </p>
-            <p class="explore-section__desc">
+            <p class="explore-section__desc disappearing-block">
               The cleaning provoked furious protests, not because the picture
               had been damaged in any way, but because it looked different.
             </p>
@@ -437,7 +443,9 @@
               <h3 class="amount__title">Amount</h3>
               <p class="amount__age">Basic 18+</p>
               <div class="amount__count">
-                <button class="amount-count__sign" type="button">-</button>
+                <button class="amount-count__sign sign-minus" type="button">
+                  &ndash;
+                </button>
                 <input
                   type="number"
                   min="0"
@@ -450,7 +458,9 @@
               </div>
               <p class="amount__age">Senior 65+</p>
               <div class="amount__count">
-                <button class="amount-count__sign" type="button">-</button>
+                <button class="amount-count__sign sign-minus" type="button">
+                  &ndash;
+                </button>
                 <input
                   type="number"
                   min="0"
@@ -501,7 +511,7 @@
                 <a
                   href="tel:+33(0)140205050"
                   target="_blank"
-                  class="contacts-section__link"
+                  class="contacts-section__link link-phone"
                   >+33(0) 1 40 20 50 50</a
                 >
               </p>
@@ -510,7 +520,7 @@
                 <a
                   href="mailto:info@louvre.fr"
                   target="_blank"
-                  class="contacts-section__link"
+                  class="contacts-section__link link-mail"
                   >info@louvre.fr</a
                 >
               </p>
@@ -527,7 +537,7 @@
     <footer class="page-footer">
       <div class="page-footer__top">
         <div class="container footer-container">
-          <div class="footer-top__logo">
+          <div class="footer-top__logo footer-logo">
             <div class="logo__img"></div>
             <div class="logo__text">Louvre</div>
           </div>
@@ -591,5 +601,6 @@
         </div>
       </div>
     </footer>
+    <script src="./index.js"></script>
   </body>
 </html>

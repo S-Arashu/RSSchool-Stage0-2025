@@ -32,9 +32,33 @@
   src: url("assets/fonts/Forum/Forum-Regular.ttf");
 }
 
+@keyframes open {
+  from {
+    left: -297px;
+  }
+
+  to {
+    left: 0;
+  }
+}
+
+@keyframes close {
+  from {
+    left: 0;
+  }
+
+  to {
+    left: -297px;
+  }
+}
+
 :root {
   --font-family: "Roboto", sans-serif;
   --second-family: "Forum", sans-serif;
+}
+
+* {
+  transition: all 0.3s ease-in-out;
 }
 
 html {
@@ -43,6 +67,18 @@ html {
 
 body {
   margin: 0;
+}
+
+.burger-open {
+  left: 297px;
+}
+
+.burger-close {
+  left: -297px;
+}
+
+.header-hamburger__menu {
+  display: none;
 }
 
 .container {
@@ -60,6 +96,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  transition: all 0.3s ease-in-out;
 }
 
 .logo,
@@ -129,6 +166,7 @@ body {
   background-repeat: no-repeat;
   background-position: calc(100%) calc(-4%);
   height: inherit;
+  transition: all 0.3s ease-in-out;
 }
 
 .welcome-section_background {
@@ -285,6 +323,7 @@ body {
   display: flex;
   flex-wrap: wrap;
   gap: 75px 60px;
+  transition: all 0.3s ease-in-out;
 }
 
 .gallery__link {
@@ -879,4 +918,490 @@ body {
 .bottom__link-to-school {
   cursor: pointer;
   text-decoration: none;
+}
+
+.parallax {
+  /* width: 100%; */
+  margin: auto;
+}
+
+.parallax__img {
+  width: 100%;
+}
+
+@media (max-width: 1910px) {
+  video {
+    width: 100%;
+  }
+
+  .controls {
+    gap: 30px;
+  }
+
+  .next-video__image {
+    width: 100%;
+  }
+}
+
+@media (max-width: 1600px) {
+  .container {
+    max-width: 1200px;
+  }
+
+  .container-header,
+  .container-welcome {
+    padding: 0 3%;
+  }
+
+  .gallery {
+    justify-content: center;
+  }
+
+  .explore-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .gallery-section-images {
+    padding: 0 2%;
+  }
+
+  .gallery-section__img {
+    width: 100%;
+  }
+
+  .tickets-section__amount {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 1200px) {
+  .container {
+    max-width: 1000px;
+  }
+
+  .navigation__link {
+    padding-left: 30px;
+  }
+
+  .tickets-section__wrapper {
+    gap: 5%;
+  }
+
+  .tickets-section__img {
+    width: 50%;
+  }
+
+  .contacts-section__map {
+    width: 60%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .container {
+    max-width: 984px;
+  }
+
+  .navigation__link {
+    display: none;
+  }
+
+  .header-hamburger__menu {
+    display: flex;
+    align-items: center;
+    z-index: 2;
+  }
+
+  .hamburger__menu {
+    margin: 0 0 41% 0;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .hamb {
+    display: block;
+    width: 30px;
+    border: 2px solid #fff;
+    transition: 0.3s ease-in-out;
+  }
+
+  #menu {
+    cursor: pointer;
+  }
+
+  .nav-item {
+    position: relative;
+  }
+
+  /* .nav-item-active::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    display: block;
+    height: 3px;
+    background-color: #f1cdb3;
+  } */
+
+  /* .nav-item-active .nav-link {
+    cursor: default;
+  } */
+
+  /* .nav-item:hover::after,
+  .nav-item:focus::after {
+    width: 100%;
+  }
+
+  .nav-link:hover:not(.nav-item-active .nav-link) {
+    filter: brightness(100%);
+  } */
+
+  .nav-link__img {
+    width: 12px;
+    height: 12px;
+  }
+
+  .nav-link {
+    text-decoration: none;
+    font-family: var(--font-family);
+    font-weight: 300;
+    font-size: 20px;
+    letter-spacing: 0.1em;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    min-width: 122px;
+    align-items: center;
+  }
+
+  .welcome-section__title {
+    font-size: 50px;
+  }
+
+  .welcome-section__desc {
+    font-size: 24px;
+  }
+
+  .container-welcome {
+    padding: 0;
+    height: 585px;
+  }
+
+  .welcome-section__link {
+    font-size: 20px;
+  }
+
+  .logo {
+    padding: 51px 0 47px 0;
+  }
+
+  .container-header {
+    padding: 0 2%;
+  }
+
+  .container-welcome {
+    padding-left: 0%;
+    background-size: 72%;
+  }
+
+  .welcome-section__about {
+    padding-top: 57px;
+  }
+
+  .welcome-section__title {
+    line-height: 172%;
+  }
+
+  .welcome-section__desc {
+    margin-bottom: 1%;
+  }
+
+  .welcome-section__link {
+    padding: 19px 34px;
+    margin: 7.6% 0 0 0;
+  }
+
+  .pagination__count {
+    font-size: 20px;
+  }
+
+  .pagination__pages {
+    width: 12px;
+    height: 12px;
+  }
+
+  .pagination {
+    justify-content: center;
+    gap: 3.6%;
+  }
+
+  .pagination__pages-info {
+    margin-left: 13%;
+    margin-right: 7%;
+    gap: 15%;
+  }
+
+  .welcome-section {
+    height: 585px;
+  }
+
+  .visiting-section__title {
+    margin: 53px 0 80px 0;
+  }
+
+  .gallery {
+    row-gap: 60px;
+    column-gap: 108px;
+  }
+
+  .gallery__img {
+    width: 330px;
+    height: 215px;
+  }
+
+  .gallery__title {
+    font-size: 28px;
+    letter-spacing: 0.11em;
+    margin-top: 8%;
+  }
+
+  .gallery__desc {
+    font-size: 20px;
+  }
+
+  .gallery__desc-google-street {
+    font-size: 16px;
+    margin-top: 2%;
+  }
+
+  .gallery__link {
+    height: 345px;
+  }
+
+  .gallery__title::after {
+    width: 150px;
+  }
+
+  .visiting-section {
+    padding-bottom: 60px;
+  }
+
+  .visiting-section__title::after {
+    bottom: -20px;
+  }
+
+  .explore-container {
+    padding: 56px 0;
+  }
+
+  .explore-desc {
+    width: 100%;
+  }
+
+  .welcome-section__title {
+    letter-spacing: 5px;
+  }
+
+  .explore-section__title::after {
+    bottom: -16px;
+  }
+
+  .explore-section__desc {
+    margin: 0;
+  }
+
+  .disappearing-block {
+    display: none;
+  }
+
+  .explore-section__title {
+    margin-bottom: 8%;
+  }
+
+  .explore-section__desc {
+    font-size: 20px;
+  }
+
+  .img-wrapper {
+    margin-top: 6.4%;
+  }
+
+  .img-wrapper::after {
+    left: 58.5%;
+  }
+
+  .video__text {
+    display: none;
+  }
+
+  .video__desc {
+    margin: 56px 0 33px 0;
+  }
+
+  .controls {
+    height: 56px;
+  }
+
+  .controls__play {
+    padding: 30px 0 30px 39px;
+  }
+
+  .progress {
+    height: 5px;
+    width: 564px;
+    margin-bottom: 1%;
+  }
+
+  .progress__volume {
+    height: 5px;
+    width: 143px;
+    margin: 0;
+  }
+
+  .progress::-webkit-slider-thumb,
+  .progress__volume::-webkit-slider-thumb {
+    width: 13px;
+    height: 13px;
+  }
+
+  .controls__volume {
+    width: 26px;
+    height: 20px;
+  }
+
+  .controls__size {
+    width: 26px;
+    height: 26px;
+    padding: 24px 39px 27px 0;
+  }
+
+  .video__other-videos {
+    gap: 41px;
+  }
+
+  .video-section {
+    margin-bottom: 57px;
+  }
+
+  .gallery-section__title {
+    padding: 55px 0;
+  }
+
+  .gallery-section {
+    height: 1460px;
+  }
+
+  .tickets-section__ticket-type {
+    display: none;
+  }
+
+  .tickets-section__img {
+    width: 700px;
+    height: 440px;
+  }
+
+  .tickets-section__wrapper {
+    gap: 73px;
+  }
+
+  .tickets-section__amount {
+    margin-right: 2.4%;
+  }
+
+  .amount__title {
+    align-self: start;
+    margin: 0;
+    margin-bottom: -6%;
+  }
+
+  .amount__count {
+    max-width: 175px;
+    height: 44px;
+    align-self: start;
+    width: 175px;
+    margin-bottom: -12px;
+    justify-content: space-around;
+  }
+
+  .amount__age {
+    padding-left: 0;
+    margin-top: 21%;
+  }
+
+  .amount__total-cost {
+    align-self: start;
+    margin-top: 20%;
+    margin-bottom: 38%;
+  }
+
+  .sign-minus {
+    padding-left: 0;
+  }
+
+  .amount__total-cost-num {
+    margin-left: 17px;
+    display: inline-block;
+  }
+
+  .tickets-section {
+    margin-bottom: 59px;
+  }
+
+  .parallax,
+  .parallax__img {
+    height: 400px;
+  }
+
+  .contacts-section__title {
+    font-size: 24px;
+  }
+
+  .contacts-section__info,
+  .contacts-section__link {
+    font-size: 20px;
+  }
+
+  .link-phone,
+  .link-mail {
+    margin-left: 1.5%;
+  }
+
+  .contacts-section__map {
+    width: 70.5%;
+  }
+
+  .contacts-section__title {
+    margin: 0 0 6% 0;
+  }
+
+  .contacts-section__contacts {
+    gap: 15px;
+  }
+
+  .footer-top__sections {
+    padding: 63px 0 50px 0;
+  }
+
+  .footer-top__socials {
+    padding-top: 10%;
+    margin-left: 5%;
+  }
+
+  .footer-top__section-right {
+    padding-left: 8%;
+  }
+
+  .footer-logo {
+    padding: 0 0 88px 0;
+  }
+
+  .bottom-text {
+    padding: 28px 0 28px 0;
+  }
+
+  .bottom__link-to-school {
+    display: inline-block;
+    padding-left: 3%;
+  }
 }
