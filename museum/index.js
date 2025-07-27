@@ -72,7 +72,6 @@ function open() {
         width: 436px;
         height: 100vh;
         position: fixed;
-        top: 128px;
         left: 0px;
         background: linear-gradient(90deg, rgba(0, 0, 0, 1) 94%, rgba(0, 0, 0, 0.5) 96%, rgba(0, 0, 0, 0) 100%);
         animation: open 1s ease-in forwards;
@@ -140,7 +139,6 @@ function open() {
         width: 100%;
         height: auto;
         position: absolute;
-        top: 118px;
         left: 0px;
         background: linear-gradient(
       90deg,
@@ -156,21 +154,21 @@ function open() {
     burger_img.classList.add("burger-images");
     burger_img.innerHTML = `
         <img
-                  class="gallery__img"
+                  class="gallery__img-burger"
                   src="./assets/img/burger-img-1.jpg"
                   alt="Louvre image"
                   width="658"
                   height="194"
                 />
                 <img
-                  class="gallery__img"
+                  class="gallery__img-burger"
                   src="./assets/img/burger-img-2.jpg"
                   alt="Louvre image"
                   width="319"
                   height="161"
                 />
                 <img
-                  class="gallery__img"
+                  class="gallery__img-burger"
                   src="./assets/img/burger-img-3.jpg"
                   alt="Louvre image"
                   width="319"
