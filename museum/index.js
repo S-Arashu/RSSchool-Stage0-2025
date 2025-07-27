@@ -43,19 +43,19 @@ function open() {
 
       const a = document.createElement("a");
       a.setAttribute("href", links[i]);
-      li.classList.add("nav-link");
-      li.classList.add("modal");
+      a.classList.add("nav-link");
+      a.classList.add("modal");
       li.prepend(a);
 
       const p = document.createElement("p");
       p.classList.add("nav-link__text");
       p.innerText = sections[i];
-      li.prepend(p);
+      a.prepend(p);
       const img = document.createElement("img");
       img.setAttribute("src", "./assets/svg/arrow.svg");
       img.setAttribute("alt", "Arrow");
       img.classList.add("nav-link__img");
-      li.append(img);
+      a.append(img);
     }
 
     // div.innerHTML = `
@@ -70,7 +70,7 @@ function open() {
     //     `;
     div.style.cssText = `
         width: 436px;
-        height: 100vh;
+        height: auto;
         position: fixed;
         left: 0px;
         background: linear-gradient(90deg, rgba(0, 0, 0, 1) 94%, rgba(0, 0, 0, 0.5) 96%, rgba(0, 0, 0, 0) 100%);
@@ -232,7 +232,7 @@ function open() {
         display: flex;
         flex-direction: column;
         align-items: flex-start;
-        height: 85vh;
+        height: auto;
         padding: 0px 0px 0px 55px;
         justify-content: flex-start;
     gap: 25px;

@@ -902,6 +902,10 @@ body {
   height: 24px;
 }
 
+.hidden-img {
+  display: none;
+}
+
 .socials__links {
   cursor: pointer;
 }
@@ -972,7 +976,8 @@ body {
   }
 
   .gallery-section-images {
-    padding: 0 2%;
+    column-gap: 4%;
+    row-gap: 2%;
   }
 
   .gallery-section__img {
@@ -1133,10 +1138,6 @@ body {
   .welcome-section__link {
     padding: 19px 34px;
     margin: 7.6% 0 0 0;
-  }
-
-  .hidden-img {
-    display: none;
   }
 
   .pagination__count {
@@ -1368,6 +1369,7 @@ body {
   .parallax,
   .parallax__img {
     height: 400px;
+    object-fit: cover;
   }
 
   .contacts-section__title {
@@ -1420,6 +1422,12 @@ body {
   .bottom__link-to-school {
     display: inline-block;
     padding-left: 3%;
+  }
+}
+
+@media (max-width: 900px) {
+  .tickets-section__wrapper {
+    gap: 23px;
   }
 }
 
@@ -1513,6 +1521,8 @@ body {
   }
 
   .burger-images {
+    display: flex;
+    flex-wrap: wrap;
     width: 90%;
     margin: auto;
     gap: 20px;
@@ -2196,7 +2206,7 @@ body {
 
   .parallax,
   .parallax__img {
-    width: 420px;
+    width: 100%;
     height: 300px;
     object-fit: cover;
   }
@@ -2249,7 +2259,7 @@ body {
 
   .bottom-text {
     font-size: 16px;
-    padding: 40px 0 22px 0;
+    padding: 40px 0 40px 0;
   }
 
   .footer-container-bottom {
@@ -2263,5 +2273,29 @@ body {
 
   .burger-images::after {
     bottom: 108px;
+  }
+}
+
+@media (max-width: 400px) {
+  .container {
+    max-width: 390px;
+  }
+  .img-wrapper,
+  .explore-img {
+    width: 300px;
+  }
+
+  .tickets-section__img {
+    width: 100%;
+  }
+
+  .hidden-menu-footer {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hidden-menu-footer {
+    width: 50%;
+    align-items: flex-end;
   }
 }
