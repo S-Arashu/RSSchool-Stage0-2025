@@ -2299,4 +2299,8 @@ body {
     width: 50%;
     align-items: flex-end;
   }
+
+  .pagination {
+    height: 60px;
+  }
 }
