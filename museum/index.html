@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Museum</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="assets/favicon.ico" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="container container-header">
+        <div class="logo">
+          <div class="logo__img"></div>
+          <div class="logo__text">Louvre</div>
+        </div>
+        <nav class="navigation">
+          <ul class="navigation__list">
+            <li class="navigation__item">
+              <a href="#visiting" class="navigation__link">Visiting</a>
+            </li>
+            <li class="navigation__item">
+              <a href="#explore" class="navigation__link">Explore</a>
+            </li>
+            <li class="navigation__item">
+              <a href="#video" class="navigation__link">Video</a>
+            </li>
+            <li class="navigation__item">
+              <a href="#gallery" class="navigation__link">Gallery</a>
+            </li>
+            <li class="navigation__item">
+              <a href="#tickets" class="navigation__link">Tickets</a>
+            </li>
+            <li class="navigation__item">
+              <a href="#contacts" class="navigation__link">Contacts</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="header-hamburger__menu">
+          <div class="hamburger__menu" id="menu">
+            <span class="hamb"></span><span class="hamb"></span
+            ><span class="hamb"></span>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="page-main">
+      <section class="section welcome-section" id="welcome">
+        <div class="container container-welcome">
+          <div class="welcome-section_background">
+            <div class="welcome-section__about">
+              <h1 class="welcome-section__title">
+                Welcome <br />
+                to the Louvre
+              </h1>
+              <p class="welcome-section__desc">From the castle to the museum</p>
+              <a
+                href="https://www.google.com/maps/@48.8618159,2.3366818,3a,75y,81.55h,73.4t/data=!3m7!1e1!3m5!1sAF1QipOVxZQuSy3Bx9T_HpH_7FtBHDTXvI6SF-A10ocT!2e10!3e12!7i5472!8i2736"
+                class="welcome-section__link"
+                target="_blank"
+                >Discover the Louvre</a
+              >
+            </div>
+            <img
+              src="./assets/img/main-pic.jpg"
+              alt="The Louvre"
+              class="hidden-img"
+            />
+            <div class="pagination">
+              <div class="pagination__pages-info">
+                <span class="pagination__count pagination__current-page"
+                  >01</span
+                ><span class="pagination__count pagination__division">|</span
+                ><span class="pagination__count pagination__summary-pages"
+                  >05</span
+                >
+              </div>
+              <div class="pagination__pages-count">
+                <div class="pagination__pages"></div>
+                <div class="pagination__pages"></div>
+                <div class="pagination__pages"></div>
+                <div class="pagination__pages"></div>
+                <div class="pagination__pages"></div>
+              </div>
+              <div class="pagination__controls">
+                <div class="pagination_left"></div>
+                <div class="pagination_right"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section visiting-section" id="visiting">
+        <div class="container">
+          <h2 class="welcome-section__title visiting-section__title">
+            Virtual tour
+          </h2>
+          <div class="gallery">
+            <a
+              class="gallery__link"
+              href="https://www.google.com/maps/@48.8606882,2.3356791,3a,90y,328.36h,87.55t/data=!3m7!1e1!3m5!1sAF1QipMZ9YgnArbwEIbTDANeSQYFu9gNqpW_2Sv8FBvY!2e10!3e12!7i4352!8i1815"
+              target="_blank"
+            >
+              <div class="gallery__card">
+                <img
+                  class="gallery__img"
+                  src="./assets/img/Royal-Palace-Virtual-Tour.jpg"
+                  alt="Royal Palace"
+                  width="440"
+                  height="285"
+                />
+                <h3 class="gallery__title">Royal Palace</h3>
+                <p class="gallery__desc">360° Virtual Tour</p>
+                <p class="gallery__desc-google-street">
+                  Google Street Panorama View
+                </p>
+              </div>
+            </a>
+            <a
+              class="gallery__link"
+              href="https://www.google.com/maps/@48.8563254,2.3352706,3a,75y,90t/data=!3m7!1e1!3m5!1sAF1QipNRj_CwP4coDMYdCHj6qHeBeJpI2VxU5BUsOX4F!2e10!3e12!7i11000!8i5500"
+              target="_blank"
+            >
+              <div class="gallery__card">
+                <img
+                  class="gallery__img"
+                  src="./assets/img/Denon-Wing-Virtual-Tour.jpg"
+                  alt="Denon Wing"
+                  width="440"
+                  height="285"
+                />
+                <h3 class="gallery__title">Denon Wing</h3>
+                <p class="gallery__desc">360° Virtual Tour</p>
+                <p class="gallery__desc-google-street">
+                  Google Street Panorama View
+                </p>
+              </div>
+            </a>
+            <a
+              class="gallery__link"
+              href="https://www.google.com/maps/@48.8601723,2.3395439,3a,88.4y,322.04h,84.25t/data=!3m7!1e1!3m5!1sAF1QipNMZGQuEA-pAUvIG_eP_2f3gWTKZEJ6XLVJ-Pgb!2e10!3e12!7i10240!8i5120"
+              target="_blank"
+            >
+              <div class="gallery__card">
+                <img
+                  class="gallery__img"
+                  src="./assets/img/Colonnade-Perrault-Virtual-Tour.jpg"
+                  alt="Colonnade Perrault"
+                  width="440"
+                  height="285"
+                />
+                <h3 class="gallery__title">Colonnade Perrault</h3>
+                <p class="gallery__desc">360° Virtual Tour</p>
+                <p class="gallery__desc-google-street">
+                  Google Street Panorama View
+                </p>
+              </div>
+            </a>
+            <a
+              class="gallery__link"
+              href="https://www.google.com/maps/@48.860183,2.3356156,3a,90y,177.69h,95.61t/data=!3m7!1e1!3m5!1sAF1QipP7uFZnTITRe-7AEVAgHAfqiCL-03gvBHcYWgF3!2e10!3e12!7i5472!8i2736"
+              target="_blank"
+            >
+              <div class="gallery__card">
+                <img
+                  class="gallery__img"
+                  src="./assets/img/Greek-hall-Virtual-Tour.jpg"
+                  alt="Greek hall"
+                  width="440"
+                  height="285"
+                />
+                <h3 class="gallery__title">Greek hall</h3>
+                <p class="gallery__desc">360° Virtual Tour</p>
+                <p class="gallery__desc-google-street">
+                  Google Street Panorama View
+                </p>
+              </div>
+            </a>
+            <a
+              class="gallery__link"
+              href="https://www.google.com/maps/@48.8598788,2.3355157,3a,82.2y,7.53h,94t/data=!3m7!1e1!3m5!1sAF1QipO1wkUUbyzpPjj-OR0mR5etZJT-xl-40XK8rDQ3!2e10!3e12!7i10240!8i5120"
+              target="_blank"
+            >
+              <div class="gallery__card">
+                <img
+                  class="gallery__img"
+                  src="./assets/img/Mona-Lisa-Virtual-Tour.jpg"
+                  alt="Mona Lisa"
+                  width="440"
+                  height="285"
+                />
+                <h3 class="gallery__title">Mona Lisa</h3>
+                <p class="gallery__desc">360° Virtual Tour</p>
+                <p class="gallery__desc-google-street">
+                  Google Street Panorama View
+                </p>
+              </div>
+            </a>
+            <a
+              class="gallery__link"
+              href="https://www.google.com/maps/@48.8563254,2.3352706,3a,90y,21.26h,79.91t/data=!3m7!1e1!3m5!1sAF1QipPpGAowYatVyk3MMGnZAaQkYm2EUk-Dlca06SS5!2e10!3e12!7i11304!8i5652"
+              target="_blank"
+            >
+              <div class="gallery__card">
+                <img
+                  class="gallery__img"
+                  src="./assets/img/Night-Palace-Virtual-Tour.jpg"
+                  alt="Night Palace"
+                  width="440"
+                  height="285"
+                />
+                <h3 class="gallery__title">Night Palace</h3>
+                <p class="gallery__desc">360° Virtual Tour</p>
+                <p class="gallery__desc-google-street">
+                  Google Street Panorama View
+                </p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section class="section explore-section" id="explore">
+        <div class="container explore-container">
+          <div class="explore-desc">
+            <h2 class="welcome-section__title explore-section__title">
+              Picture explore
+            </h2>
+            <p class="explore-section__desc">
+              Las Meninas is a 1656 painting by Diego Velázquez, the leading
+              artist of the Spanish Golden Age.
+            </p>
+            <p class="explore-section__desc">
+              It was cleaned in 1984 to remove a
+              <span class="allocation">"yellow veil"</span> of dust that had
+              gathered since the previous restoration in the 19th century.
+            </p>
+            <p class="explore-section__desc disappearing-block">
+              The cleaning provoked furious protests, not because the picture
+              had been damaged in any way, but because it looked different.
+            </p>
+          </div>
+          <div class="img-wrapper">
+            <img
+              src="./assets/img/before.jpg"
+              alt="Picture explore"
+              class="explore-img"
+            />
+          </div>
+        </div>
+      </section>
+      <section class="section video-section" id="video">
+        <div class="container">
+          <div class="video__desc">
+            <h2 class="welcome-section__title video-section__title">
+              Video journey
+            </h2>
+            <p class="video__text">
+              Enter and visit one of the most famous museums in the world and
+              enjoy masterpieces such as Mona Lisa or Hammurabi's Code
+            </p>
+          </div>
+          <div class="video__items">
+            <div class="video__wrapper">
+              <video
+                src="assets/video/video.mp4"
+                poster="./assets/img/video-main.jpg"
+              ></video>
+              <input
+                type="range"
+                value="30"
+                min="0"
+                max="100"
+                step="1"
+                class="progress-hiding"
+              />
+              <div class="controls">
+                <img
+                  src="./assets/svg/play-button.svg"
+                  alt="Play button"
+                  class="controls__play"
+                />
+                <input
+                  type="range"
+                  value="54"
+                  min="0"
+                  max="100"
+                  step="1"
+                  class="progress"
+                />
+                <img
+                  src="./assets/svg/volume.svg"
+                  alt="Volume icon"
+                  class="controls__volume"
+                />
+                <input
+                  type="range"
+                  value="40"
+                  min="0"
+                  max="100"
+                  step="1"
+                  class="progress__volume"
+                />
+                <img
+                  src="./assets/svg/video-size.svg"
+                  alt="Full screen"
+                  class="controls__size"
+                />
+              </div>
+            </div>
+            <div class="video__other-videos">
+              <div class="next-video">
+                <img
+                  src="./assets/img/video-statues.jpg"
+                  alt="Exposition - Le Corps et l’Ame. De Dona..."
+                  class="next-video__image"
+                />
+                <!-- <button class="next-video__play-button"></button> -->
+              </div>
+              <div class="next-video">
+                <img
+                  src="./assets/img/video-statue.jpg"
+                  alt="Au Louvre ! La Venus de Milo"
+                  class="next-video__image"
+                />
+                <!-- <button class="next-video__play-button">
+                  <img
+                    src="./assets/svg/youtube-icon.svg"
+                    alt="Play button"
+                    class="play-button"
+                  />
+                </button> -->
+              </div>
+              <div class="next-video">
+                <img
+                  src="./assets/img/video-museum.jpg"
+                  alt="Promenade dans les collections mesop..."
+                  class="next-video__image"
+                />
+                <!-- <button class="next-video__play-button">
+                  <img
+                    src="./assets/svg/youtube-icon.svg"
+                    alt="Play button"
+                    class="play-button"
+                  />
+                </button> -->
+              </div>
+            </div>
+          </div>
+          <div class="video__pagination">
+            <img
+              src="./assets/svg/pagination-left.svg"
+              alt="Previous page"
+              class="video__pagination-left"
+            />
+            <div
+              class="video__pagination-page video__pagination-current-page"
+            ></div>
+            <div class="video__pagination-page"></div>
+            <div class="video__pagination-page"></div>
+            <div class="video__pagination-page"></div>
+            <div class="video__pagination-page"></div>
+            <img
+              src="./assets/svg/pagination-right.svg"
+              alt="Next page"
+              class="video__pagination-right"
+            />
+          </div>
+        </div>
+      </section>
+      <section class="section gallery-section" id="gallery">
+        <div class="container">
+          <h2 class="welcome-section__title gallery-section__title">
+            Art Gallery
+          </h2>
+          <div class="gallery-section-images">
+            <div class="gallery-section__empty-block-for-margin"></div>
+            <img
+              src="./assets/img/galery2.jpg"
+              alt="Image 2"
+              class="gallery-section__img"
+            />
+            <img
+              src="./assets/img/galery9.jpg"
+              alt="Image 9"
+              class="gallery-section__img"
+            /><img
+              src="./assets/img/galery4.jpg"
+              alt="Image 4"
+              class="gallery-section__img"
+            /><img
+              src="./assets/img/galery6.jpg"
+              alt="Image 6"
+              class="gallery-section__img"
+            /><img
+              src="./assets/img/galery13.jpg"
+              alt="Image 13"
+              class="gallery-section__img"
+            /><img
+              src="./assets/img/galery1.jpg"
+              alt="Image 1"
+              class="gallery-section__img"
+            /><img
+              src="./assets/img/galery8.jpg"
+              alt="Image 8"
+              class="gallery-section__img"
+            /><img
+              src="./assets/img/galery3.jpg"
+              alt="Image 3"
+              class="gallery-section__img"
+            /><img
+              src="./assets/img/galery5.jpg"
+              alt="Image 5"
+              class="gallery-section__img"
+            /><img
+              src="./assets/img/galery14.jpg"
+              alt="Image 14"
+              class="gallery-section__img"
+            />
+            <div class="gallery-section__empty-block-for-margin"></div>
+            <img
+              src="./assets/img/galery7.jpg"
+              alt="Image 7"
+              class="gallery-section__img"
+            /><img
+              src="./assets/img/galery10.jpg"
+              alt="Image 10"
+              class="gallery-section__img"
+            /><img
+              src="./assets/img/galery15.jpg"
+              alt="Image 15"
+              class="gallery-section__img"
+            /><img
+              src="./assets/img/galery12.jpg"
+              alt="Image 12"
+              class="gallery-section__img"
+            /><img
+              src="./assets/img/galery11.jpg"
+              alt="Image 11"
+              class="gallery-section__img"
+            />
+            <div class="gallery-images__wrapper"></div>
+          </div>
+        </div>
+      </section>
+      <section class="section tickets-section" id="tickets">
+        <div class="container">
+          <h2
+            class="welcome-section__title visiting-section__title tickets-section__title"
+          >
+            BUY TICKETS
+          </h2>
+          <div class="tickets-section__wrapper">
+            <img
+              src="./assets/img/tickets-img.jpg"
+              alt="Tickets"
+              class="tickets-section__img"
+            />
+            <div class="tickets-section__ticket-type">
+              <h3 class="ticket-type__title">Ticket Type</h3>
+              <label class="ticket-type__variant"
+                >Permanent exhibition
+                <input
+                  class="ticket-type__input"
+                  type="radio"
+                  checked="checked"
+                  name="radio"
+                />
+                <span class="tickets-section__checkmark"></span>
+              </label>
+              <label class="ticket-type__variant"
+                >Temporary exhibition
+                <input class="ticket-type__input" type="radio" name="radio" />
+                <span class="tickets-section__checkmark"></span>
+              </label>
+              <label class="ticket-type__variant"
+                >Combined Admission
+                <input class="ticket-type__input" type="radio" name="radio" />
+                <span class="tickets-section__checkmark"></span>
+              </label>
+            </div>
+            <div class="tickets-section__amount">
+              <h3 class="amount__title">Amount</h3>
+              <p class="amount__age">Basic 18+</p>
+              <div class="amount__count">
+                <button class="amount-count__sign sign-minus" type="button">
+                  &ndash;
+                </button>
+                <input
+                  type="number"
+                  min="0"
+                  max="20"
+                  value="1"
+                  readonly
+                  class="amount-count__number"
+                />
+                <button class="amount-count__sign" type="button">+</button>
+              </div>
+              <p class="amount__age">Senior 65+</p>
+              <div class="amount__count">
+                <button class="amount-count__sign sign-minus" type="button">
+                  &ndash;
+                </button>
+                <input
+                  type="number"
+                  min="0"
+                  max="20"
+                  value="1"
+                  readonly
+                  class="amount-count__number"
+                />
+                <button class="amount-count__sign" type="button">+</button>
+              </div>
+              <h3 class="amount__total-cost">
+                Total €<span class="amount__total-cost-num">220</span>
+              </h3>
+              <button class="amount__buy-now">Buy Now</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="parallax">
+        <img
+          src="./assets/img/parallax 1.jpg"
+          alt="Parallax"
+          class="parallax__img"
+        />
+      </div>
+      <section class="section contacts-section" id="contacts">
+        <div class="container">
+          <h2 class="welcome-section__title visiting-section__title">
+            Contacts
+          </h2>
+          <div class="contacts-section__wrapper">
+            <div class="contacts-section__contacts">
+              <h3 class="contacts-section__title contacts-title">
+                Palais Royal <br />
+                Musee du Louvre
+              </h3>
+              <p class="contacts-section__info">
+                address:
+                <a
+                  href="https://maps.app.goo.gl/fHTV1HtEK5iUbPNHA"
+                  target="_blank"
+                  class="contacts-section__link"
+                  >75001 Paris, France</a
+                >
+              </p>
+              <p class="contacts-section__info">
+                phone
+                <a
+                  href="tel:+33(0)140205050"
+                  target="_blank"
+                  class="contacts-section__link link-phone"
+                  >+33(0) 1 40 20 50 50</a
+                >
+              </p>
+              <p class="contacts-section__info">
+                mail
+                <a
+                  href="mailto:info@louvre.fr"
+                  target="_blank"
+                  class="contacts-section__link link-mail"
+                  >info@louvre.fr</a
+                >
+              </p>
+            </div>
+            <img
+              src="./assets/img/map.jpg"
+              alt="Map"
+              class="contacts-section__map"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="page-footer">
+      <div class="page-footer__top">
+        <div class="container footer-container">
+          <div class="footer-top__logo footer-logo">
+            <div class="logo__img"></div>
+            <div class="logo__text">Louvre</div>
+          </div>
+          <div class="footer-top__sections footer-top__section-left">
+            <a href="#visiting" class="footer-top__sections-link">Visiting</a
+            ><a href="#explore" class="footer-top__sections-link">Explore</a
+            ><a href="#video" class="footer-top__sections-link">Video</a>
+          </div>
+          <div class="footer-top__sections footer-top__section-right">
+            <a href="#gallery" class="footer-top__sections-link">Gallery</a
+            ><a href="#tickets" class="footer-top__sections-link">Tickets</a
+            ><a href="#contacts" class="footer-top__sections-link">Contacts</a>
+          </div>
+          <div class="hidden-menu-footer">
+            <a
+              href="#visiting"
+              class="footer-top__sections-link hidden-section-link"
+              >Visiting</a
+            ><a
+              href="#explore"
+              class="footer-top__sections-link hidden-section-link"
+              >Explore</a
+            ><a
+              href="#video"
+              class="footer-top__sections-link hidden-section-link"
+              >Video</a
+            >
+            <a
+              href="#gallery"
+              class="footer-top__sections-link hidden-section-link"
+              >Gallery</a
+            ><a
+              href="#tickets"
+              class="footer-top__sections-link hidden-section-link"
+              >Tickets</a
+            ><a
+              href="#contacts"
+              class="footer-top__sections-link hidden-section-link"
+              >Contacts</a
+            >
+          </div>
+          <div class="footer-top__socials">
+            <a href="https://www.youtube.com/user/louvre" class="socials__links"
+              ><img
+                src="./assets/svg/utube.svg"
+                alt="Youtube"
+                target="_blank"
+                class="socials__img" /></a
+            ><a
+              href="https://www.instagram.com/museelouvre/"
+              class="socials__links"
+              ><img
+                src="./assets/svg/insta.svg"
+                alt="Instagram"
+                target="_blank"
+                class="socials__img" /></a
+            ><a
+              href="https://www.facebook.com/museedulouvre"
+              class="socials__links"
+              ><img
+                src="./assets/svg/facebook.svg"
+                alt="Facebook"
+                target="_blank"
+                class="socials__img" /></a
+            ><a href="http://twitter.com/museelouvre" class="socials__links"
+              ><img src="./assets/svg/X.svg" alt="X" class="socials__img" /></a
+            ><a
+              href="https://www.pinterest.fr/museedulouvre/"
+              class="socials__links"
+              ><img
+                src="./assets/svg/pin.svg"
+                alt="Pinterest"
+                target="_blank"
+                class="socials__img"
+            /></a>
+          </div>
+        </div>
+      </div>
+      <div class="page-footer__bottom">
+        <div class="container footer-container footer-container-bottom">
+          <p class="bottom-text bottom__year">&copy 2021</p>
+          <a
+            href="https://rs.school/"
+            target="_blank"
+            class="bottom-text bottom__link-to-school"
+            >The Rolling Scopes School</a
+          >
+          <p class="bottom-text bottom__username">Username</p>
+        </div>
+      </div>
+    </footer>
+    <script src="./index.js"></script>
+  </body>
+</html>
