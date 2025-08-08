@@ -162,22 +162,90 @@ body {
 }
 
 .container-welcome {
-  background-image: url(./assets/img/main-pic.jpg);
+  /* background-image: url(./assets/img/main-pic.jpg);
+  background-repeat: no-repeat;
+  background-position: calc(100%) calc(-4%); */
+  height: inherit;
+  position: relative;
+  /* transition: all 0.3s ease-in-out; */
+}
+
+.welcome-slider {
+  height: 810px;
+  position: absolute;
+  max-width: 1440px;
+  /* margin: 0 auto; */
+  /* width: 100%; */
+  /* margin: auto; */
+  /* z-index: 1; */
+  /* width: 1440px; */
+  overflow: hidden;
+  /* margin-left: 25.5%; */
+}
+
+.tns-outer {
+  margin-left: 31%;
+}
+
+/* #tns1 { */
+/* width: 1440px; */
+/* overflow: hidden; */
+/* } */
+
+/* #tns1 > .tns-item {
+  width: calc(100%);
+} */
+
+.slider-image {
+  text-align: end;
+  height: 750px;
+  /* width: 1440px; */
+}
+
+/* .slider-image img {
+  max-width: 10%;
+} */
+
+/* .slider-image-one,
+.slider-image-two,
+.slider-image-three,
+.slider-image-four,
+.slider-image-five {
   background-repeat: no-repeat;
   background-position: calc(100%) calc(-4%);
   height: inherit;
   transition: all 0.3s ease-in-out;
+} */
+
+/* .slider-image-one {
+  background-image: url(./assets/img/1.jpg);
 }
+
+.slider-image-two {
+  background-image: url(./assets/img/2.jpg);
+}
+
+.slider-image-three {
+  background-image: url(./assets/img/3.jpg);
+}
+
+.slider-image-four {
+  background-image: url(./assets/img/4.jpg);
+}
+
+.slider-image-five {
+  background-image: url(./assets/img/5.jpg);
+} */
 
 .welcome-section_background {
   background: #030303;
   background: linear-gradient(
     90deg,
-    rgba(0, 0, 0, 1) 18%,
-    rgba(0, 0, 0, 0.5) 44%,
-    rgba(0, 0, 0, 0) 54%
+    rgba(0, 0, 0, 1) 68%,
+    rgba(0, 0, 0, 0.5) 83%,
+    rgba(0, 0, 0, 0) 96%
   );
-  width: inherit;
+  width: 47%;
   height: inherit;
   position: relative;
 }
@@ -227,6 +295,16 @@ body {
 .welcome-section__link:hover {
   background-color: #9d8665;
 }
+
+/* .tns-visually-hidden {
+  position: static !important;
+  clip: auto !important;
+  height: auto !important;
+  width: auto !important;
+  margin: 0 !important;
+  overflow: visible !important;
+  color: #fff;
+} */
 
 .pagination {
   position: absolute;
@@ -285,7 +363,8 @@ body {
   cursor: pointer;
 }
 
-.pagination__pages:hover {
+.pagination__pages:hover,
+.active {
   background-color: #d2b183;
 }
 

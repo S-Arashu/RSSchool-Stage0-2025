@@ -6,6 +6,12 @@
     <title>Museum</title>
     <link rel="stylesheet" href="style.css" />
     <link rel="icon" href="assets/favicon.ico" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.3/tiny-slider.css"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.3/min/tiny-slider.js"></script>
+    <script type="module" src="./slider.js"></script>
   </head>
   <body>
     <header class="page-header">
@@ -47,6 +53,45 @@
     <main class="page-main">
       <section class="section welcome-section" id="welcome">
         <div class="container container-welcome">
+          <div class="welcome-slider">
+            <div class="tiny-slider">
+              <div class="slider-image">
+                <img src="./assets/img/1.jpg" alt="Slide 1" />
+              </div>
+              <div class="slider-image">
+                <img src="./assets/img/2.jpg" alt="Slide 2" />
+              </div>
+              <div class="slider-image">
+                <img src="./assets/img/3.jpg" alt="Slide 3" />
+              </div>
+              <div class="slider-image">
+                <img src="./assets/img/4.jpg" alt="Slide 4" />
+              </div>
+              <div class="slider-image">
+                <img src="./assets/img/5.jpg" alt="Slide 5" />
+              </div>
+            </div>
+          </div>
+          <div class="pagination">
+            <div class="pagination__pages-info">
+              <span class="pagination__count pagination__current-page">01</span
+              ><span class="pagination__count pagination__division">|</span
+              ><span class="pagination__count pagination__summary-pages"
+                >05</span
+              >
+            </div>
+            <div class="pagination__pages-count">
+              <div class="pagination__pages active"></div>
+              <div class="pagination__pages"></div>
+              <div class="pagination__pages"></div>
+              <div class="pagination__pages"></div>
+              <div class="pagination__pages"></div>
+            </div>
+            <div class="pagination__controls">
+              <div class="pagination_left"></div>
+              <div class="pagination_right"></div>
+            </div>
+          </div>
           <div class="welcome-section_background">
             <div class="welcome-section__about">
               <h1 class="welcome-section__title">
@@ -68,7 +113,7 @@
               width="728"
               height="546"
             />
-            <div class="pagination">
+            <!-- <div class="pagination">
               <div class="pagination__pages-info">
                 <span class="pagination__count pagination__current-page"
                   >01</span
@@ -88,7 +133,7 @@
                 <div class="pagination_left"></div>
                 <div class="pagination_right"></div>
               </div>
-            </div>
+            </div> -->
           </div>
         </div>
       </section>
@@ -670,6 +715,27 @@
         </div>
       </div>
     </footer>
+    <script>
+      var slider = tns({
+        container: ".tiny-slider",
+        controlsContainer: ".pagination__controls",
+        navContainer: ".pagination__pages-count",
+        items: 1,
+        loop: true,
+        autoWidth: true,
+        loop: true,
+        slideBy: "page",
+        autoplay: false,
+        nav: true,
+        navPosition: "bottom",
+        controls: true,
+        controlsPosition: "bottom",
+        autoplayButtonOutput: false,
+        mouseDrag: true,
+        swipeAngle: false,
+      });
+    </script>
+
     <script src="./index.js"></script>
   </body>
 </html>
