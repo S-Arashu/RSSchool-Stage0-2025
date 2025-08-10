@@ -309,3 +309,16 @@ addEventListener("resize", (event) => {
     setTimeout(() => modal[0].remove(), 300);
   }
 });
+
+const progress = document.querySelector(".progress");
+const progressVolume = document.querySelector(".progress__volume");
+
+progress.addEventListener("input", function () {
+  const value = this.value;
+  this.style.background = `linear-gradient(to right, #710707 0%, #710707 ${value}%, #fff ${value}%, white 100%)`;
+});
+
+progressVolume.addEventListener("input", function () {
+  const value = this.value;
+  this.style.background = `linear-gradient(to right, #710707 0%, #710707 ${value}%, #fff ${value}%, white 100%)`;
+});

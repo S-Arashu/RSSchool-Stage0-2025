@@ -11,6 +11,7 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.3/tiny-slider.css"
     />
     <script src="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.3/min/tiny-slider.js"></script>
+
     <script type="module" src="./slider.js"></script>
   </head>
   <body>
@@ -308,10 +309,18 @@
           </div>
           <div class="video__items">
             <div class="video__wrapper">
-              <video
-                src="assets/video/video.mp4"
-                poster="./assets/img/video-main.jpg"
-              ></video>
+              <div class="main-video">
+                <iframe
+                  class="main-iframe-video"
+                  src="https://www.youtube.com/embed/zp1BXPX8jcU?si=8K-L5orDyJKawRHY"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  loading="lazy"
+                  allowfullscreen
+                ></iframe>
+              </div>
               <input
                 type="range"
                 value="30"
@@ -356,19 +365,35 @@
             </div>
             <div class="video__other-videos">
               <div class="next-video">
-                <img
-                  src="./assets/img/video-statues.jpg"
-                  alt="Exposition - Le Corps et l’Ame. De Dona..."
-                  class="next-video__image"
-                />
+                <div class="carousel-video">
+                  <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/aWmJ5DgyWPI?si=NftJjV840GKdCpvZ"
+                    title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    loading="lazy"
+                    allowfullscreen
+                  ></iframe>
+                </div>
                 <!-- <button class="next-video__play-button"></button> -->
               </div>
               <div class="next-video">
-                <img
-                  src="./assets/img/video-statue.jpg"
-                  alt="Au Louvre ! La Venus de Milo"
-                  class="next-video__image"
-                />
+                <div class="carousel-video">
+                  <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/Vi5D6FKhRmo?si=oRwy0b-ohfN1HdwJ"
+                    title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    loading="lazy"
+                    allowfullscreen
+                  ></iframe>
+                </div>
                 <!-- <button class="next-video__play-button">
                   <img
                     src="./assets/svg/youtube-icon.svg"
@@ -378,11 +403,41 @@
                 </button> -->
               </div>
               <div class="next-video">
-                <img
-                  src="./assets/img/video-museum.jpg"
-                  alt="Promenade dans les collections mesop..."
-                  class="next-video__image"
-                />
+                <div class="carousel-video">
+                  <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/NOhDysLnTvY?si=CKC7ySMAqQUMGtzQ"
+                    title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    loading="lazy"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+                <!-- <button class="next-video__play-button">
+                  <img
+                    src="./assets/svg/youtube-icon.svg"
+                    alt="Play button"
+                    class="play-button"
+                  />
+                </button> -->
+              </div>
+              <div class="next-video">
+                <div class="carousel-video">
+                  <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/2OR0OCr6uRE?si=W51ZQjLJk3gbmo7u"
+                    title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    loading="lazy"
+                    allowfullscreen
+                  ></iframe>
+                </div>
                 <!-- <button class="next-video__play-button">
                   <img
                     src="./assets/svg/youtube-icon.svg"
@@ -733,6 +788,39 @@
         autoplayButtonOutput: false,
         mouseDrag: true,
         swipeAngle: false,
+      });
+    </script>
+
+    <!-- <script
+      src="https://code.jquery.com/jquery-3.7.1.slim.js"
+      integrity="sha256-UgvvN8vBkgO0luPSUl2s8TIlOSYRoGFAX4jlCIm9Adc="
+      crossorigin="anonymous"
+    ></script> -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+    <!-- <script defer src="js/jquery.flexslider-min.js"></script> -->
+    <script src="jquery.flexslider.js" type="text/javascript" defer></script>
+    <link
+      rel="stylesheet"
+      href="flexslider.css"
+      type="text/css"
+      media="screen"
+    />
+
+    <script>
+      if (window.jQuery) {
+        console.log("Yes!");
+      } else {
+        console.log("No");
+      }
+    </script>
+
+    <script type="text/javascript">
+      $(document).ready(function () {
+        $(window).load(function () {
+          $(".video__other-videos").flexslider({
+            animation: "slide",
+          });
+        });
       });
     </script>
 
